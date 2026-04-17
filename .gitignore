@@ -1,0 +1,15 @@
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+.venv
+
+.DS_Store
+
+others/
+models/
+chroma_db/
+outputs/
